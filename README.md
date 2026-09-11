@@ -1,16 +1,33 @@
-## Hi there 👋
+# Привет! Я Варвара, Системный аналитик 🚀
 
-<!--
-**BobyrVarvara/BobyrVarvara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Я специализируюсь на проектировании ИТ-систем, сборе требований, моделировании бизнес-процессов и проектировании API. В моем портфолио собраны практические кейсы из разных доменов (MedTech, IoT, Логистика), демонстрирующие коммерческий подход к системному анализу.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Мой стек технологий и инструменты
+* **Анализ и требования:** SRS, Use Cases, User Stories, MindMaps.
+* **Моделирование процессов и архитектуры:** BPMN 2.0, UML (Sequence, Class, Component, Use Case), DFD.
+* **Проектирование API и интеграций:** REST (OpenAPI / Swagger), gRPC, Брокеры сообщений (Apache Kafka, RabbitMQ).
+* **Базы данных:** PostgreSQL (Проектирование ERD, сложные SQL-запросы: JOINs, оконные функции).
+* **Инструменты:** Enterprise Architect / Draw.io, Miro, Postman, GitHub.
+
+---
+
+### 🗺 Матрица компетенций и проекты
+*Нажмите на ссылку в таблице, чтобы перейти к конкретному артефакту в репозитории проекта.*
+
+| Проект / Бизнес-домен | Требования и логика | Архитектура и Схемы | Интеграции и Данные |
+| :--- | :--- | :--- | :--- |
+| **📱 TripPlan** <br>*(Дипломный проект)* | [Use Cases](https://github.com) <br> [MindMap](https://github.com) | [Use Case Diagram](https://github.com) <br> [Class Diagram](https://github.com) | [REST API Swagger](https://github.com) |
+| **🧠 MedTech / ИИ** <br>*(Онлайн-запись)* | [SRS (152-ФЗ / NFR)](https://github.com) | [UML Sequence Digram](https://github.com) | [gRPC & REST Specs](https://github.com) |
+| **🚚 Логистика & ПВЗ** <br>*(Ценообразование)* | [Бизнес-цели (STAR)](https://github.com) | [BPMN 2.0 (As-Is/To-Be)](https://github.com) <br> [Component Diagram](https://github.com) | [Kafka & RabbitMQ Схемы](https://github.com) <br> [PostgreSQL ERD](https://github.com) |
+| **🌱 GreenTech / IoT** <br>*(Умный дом)* | [User Stories](https://github.com) | [Data Flow Diagram (DFD)](https://github.com) | [Сложные SQL-запросы](https://github.com) <br> (MQTT протокол) |
+| **📚 Сборник практик** <br>*(Курс Нетологии)* | [ТЗ и постановка задач](https://github.com) | [Архив базовых схем](https://github.com) | [Базовые SQL-запросы](https://github.com) |
+
+---
+
+### 📫 Как со мной связаться
+
+* **Email:** varyabobyr@gmail.com, honey_m@inbox.ru
+* **Резюме:** [[Ссылка на HeadHunter](https://krasnodar.hh.ru/resume/fc20445fff0c247ce50039ed1f625672304552)]
+
