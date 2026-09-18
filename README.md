@@ -18,7 +18,7 @@
 
 | Проект / Бизнес-домен | Требования и логика | Архитектура и Схемы | Интеграции и Данные |
 | :--- | :--- | :--- | :--- |
-| **📱 TripPlan** <br>*[(Дипломный проект)]/(https://github.com/BobyrVarvara/TripPlan/tree/main) * | [Use Cases](https://github.com) <br> [MindMap](https://github.com/BobyrVarvara/TripPlan/blob/main/requirements/mindmap.md) | [Use Case Diagram](https://github.com) <br> [Class Diagram](https://github.com) | [REST API Swagger](https://github.com) |
+| **📱 TripPlan** <br>* [(Дипломный проект)](https://github.com/BobyrVarvara/TripPlan/tree/main) * | [Use Cases](https://github.com) <br> [MindMap](https://github.com/BobyrVarvara/TripPlan/blob/main/requirements/mindmap.md) | [Use Case Diagram](https://github.com) <br> [Class Diagram](https://github.com) | [REST API Swagger](https://github.com) |
 | **🧠 MedTech / ИИ** <br>*(Онлайн-запись)* | [SRS (152-ФЗ / NFR)](https://github.com) | [UML Sequence Digram](https://github.com) | [gRPC & REST Specs](https://github.com) |
 | **🚚 Logistics / Marketplaces** <br>*(Ценообразование)* | [Бизнес-цели (STAR)](https://github.com) | [BPMN 2.0 (As-Is/To-Be)](https://github.com) <br> [Component Diagram](https://github.com) | [Kafka & RabbitMQ Схемы](https://github.com) <br> [PostgreSQL ERD](https://github.com) |
 | **🌱 GreenTech / IoT** <br>*(Умный дом)* | [User Stories](https://github.com) | [Data Flow Diagram (DFD)](https://github.com) | [Сложные SQL-запросы](https://github.com) <br> (MQTT протокол) |
