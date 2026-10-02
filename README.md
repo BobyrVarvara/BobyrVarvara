@@ -23,6 +23,15 @@
 | [**🚚 Logistics / Marketplaces**](https://github.com/BobyrVarvara/Logistics-Marketplaces) <br>*(Ценообразование)* | [Бизнес-цели (STAR)](https://github.com) | [BPMN 2.0 (As-Is/To-Be)](https://github.com) <br> [Component Diagram](https://github.com) | [Kafka & RabbitMQ Схемы](https://github.com) <br> [PostgreSQL ERD](https://github.com) |
 | [**🌱 GreenTech / IoT**](https://github.com/BobyrVarvara/GreenTech-IoT) <br>*(Умный дом)* | [User Stories](https://github.com) | [Data Flow Diagram (DFD)](https://github.com) | [Сложные SQL-запросы](https://github.com) <br> (MQTT протокол) |
 
+## 🛠️ Инженерная песочница и база технических артефактов
+
+В дополнение к сквозным проектам, я веду изолированный репозиторий-базу знаний: **[SA Engineering Sandbox](ссылка_на_репозиторий_песочницы)**. 
+
+В нём агрегированы мои атомарные технические наработки, шаблоны и скрипты автоматизации, которые я повторно использую при проектировании крупных систем:
+* **Проектирование БД:** Практические DDL/DML скрипты, сложные агрегационные и оконные функции в PostgreSQL.
+* **Автоматизация и Analytics:** Скрипты трансформации и очистки массивов данных с помощью Python и библиотеки Pandas.
+* **Интеграционные контракты:** Изолированные примеры маппинга данных, конфигурации REST API и валидации схем (JSON/XML).
+* **QA & Git Flow:** Чек-листы верификации требований, тест-кейсы для API и шаблоны организации веток при командной разработке.
 
 ---
 
