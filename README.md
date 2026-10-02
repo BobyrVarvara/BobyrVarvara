@@ -22,7 +22,7 @@
 | [**🧠 MedTech / ИИ**](https://github.com/BobyrVarvara/MedTech) <br>*(Онлайн-запись)* | [SRS (152-ФЗ / NFR)](https://github.com) | [UML Sequence Digram](https://github.com) | [gRPC & REST Specs](https://github.com) |
 | [**🚚 Logistics / Marketplaces**](https://github.com/BobyrVarvara/Logistics-Marketplaces) <br>*(Ценообразование)* | [Бизнес-цели (STAR)](https://github.com) | [BPMN 2.0 (As-Is/To-Be)](https://github.com) <br> [Component Diagram](https://github.com) | [Kafka & RabbitMQ Схемы](https://github.com) <br> [PostgreSQL ERD](https://github.com) |
 | [**🌱 GreenTech / IoT**](https://github.com/BobyrVarvara/GreenTech-IoT) <br>*(Умный дом)* | [User Stories](https://github.com) | [Data Flow Diagram (DFD)](https://github.com) | [Сложные SQL-запросы](https://github.com) <br> (MQTT протокол) |
-| [**📚 Сборник практик**](https://github.com/BobyrVarvara/Collection-of-Practices) <br>*(Курс Нетологии)* | [ТЗ и постановка задач](https://github.com) | [Архив базовых схем](https://github.com) | [Базовые SQL-запросы](https://github.com) |
+
 
 ---
 
