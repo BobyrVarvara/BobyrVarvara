@@ -23,7 +23,8 @@
 | [**🚚 Logistics / Marketplaces**](https://github.com/BobyrVarvara/Logistics-Marketplaces) <br>*(Ценообразование)* | [Бизнес-цели (STAR)](https://github.com) | [BPMN 2.0 (As-Is/To-Be)](https://github.com) <br> [Component Diagram](https://github.com) | [Kafka & RabbitMQ Схемы](https://github.com) <br> [PostgreSQL ERD](https://github.com) |
 | [**🌱 GreenTech / IoT**](https://github.com/BobyrVarvara/GreenTech-IoT) <br>*(Умный дом)* | [User Stories](https://github.com) | [Data Flow Diagram (DFD)](https://github.com) | [Сложные SQL-запросы](https://github.com) <br> (MQTT протокол) |
 
-## 🛠️ Инженерная песочница и база технических артефактов
+
+### 🛠️ Инженерная песочница и база технических артефактов
 
 В дополнение к сквозным проектам, я веду изолированный репозиторий-базу знаний: **[SA Engineering Sandbox](ссылка_на_репозиторий_песочницы)**. 
 
