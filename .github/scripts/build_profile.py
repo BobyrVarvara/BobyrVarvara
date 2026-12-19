@@ -8,8 +8,8 @@ SANDBOX_DIR = BASE_DIR / "sandbox"
 USER = "BobyrVarvara"
 
 def fix_links_for_profile(text: str, repo: str) -> str:
-    blob_base = f"https://github.com{USER}/{repo}/blob/main/"
-    raw_base = f"https://githubusercontent.com{USER}/{repo}/main/"
+    blob_base = "https://github.com" + USER + "/" + repo + "/blob/main/"
+    raw_base = "https://githubusercontent.com" + USER + "/" + repo + "/main/"
 
     text = re.sub(
         r'src="\./([^"]+\.(?:png|jpg|jpeg|svg))"',
@@ -53,52 +53,63 @@ def build_tripplan_block() -> str:
         flags=re.DOTALL,
     )
     body = fix_links_for_profile(body, "TripPlan")
+    repo_url = "https://github.com" + USER + "/TripPlan"
 
     return (
         "<details>\n"
         "<summary><h3>📱 1. TripPlan — система планирования путешествий (Дипломный проект)</h3></summary>\n\n"
         f"{body}\n\n"
-        f"🚀 [Открыть репозиторий TripPlan целиком](https://github.com{USER}/TripPlan)\n"
+        f"🚀 [Открыть репозиторий TripPlan целиком]({repo_url})\n"
         "</details>"
     )
 
-def build_sandbox_block(sandbox_raw: str) -> str:
-    sections_match = re.search(
-        r"<!-- START_SANDBOX_SECTIONS -->(.*?)<!-- END_SANDBOX_SECTIONS -->",
-        sandbox_raw,
-        flags=re.DOTALL,
-    )
-    sections_text = sections_match.group(1).strip() if sections_match else ""
+def extract_section_intro(rel_readme: str) -> str:
+    path = SANDBOX_DIR / rel_readme
+    if not path.exists():
+        return ""
+    lines = path.read_text(encoding="utf-8").splitlines()
+    intro = []
+    for line in lines:
+        s = line.strip()
+        if s.startswith("# "):
+            continue
+        if s == "---" or s.startswith("|") or s.startswith("## "):
+            break
+        if s:
+            intro.append(s)
+    return " ".join(intro)
 
-    summary_cards = []
-    for block in re.finditer(r"<details>\s*<summary><h3>(.*?)</h3></summary>(.*?)</details>", sections_text, flags=re.DOTALL):
-        sec_title = block.group(1).strip()
-        sec_inner = block.group(2).strip()
-        intro_lines = []
-        sub_items = []
-        for line in sec_inner.splitlines():
-            if line.startswith("<summary><b>"):
-                item_title = re.sub(r"</?[^>]+>", "", line).strip()
-                sub_items.append(f"  * {item_title}")
-            elif not line.startswith("<") and not line.startswith("📄") and not line.startswith("📁") and not line.startswith("---") and not line.startswith("###"):
-                if not sub_items and line.strip():
-                    intro_lines.append(line.strip())
+def build_sandbox_block() -> str:
+    base_tree = "https://github.com" + USER + "/SA-Engineering-Sandbox/tree/main/"
+    repo_url = "https://github.com" + USER + "/SA-Engineering-Sandbox"
 
-        card = f"* **{sec_title}**"
-        if intro_lines:
-            card += f" — {' '.join(intro_lines)}"
-        if sub_items:
-            card += "\n" + "\n".join(sub_items)
-        summary_cards.append(card)
+    sections = [
+        ("requirements", "📐 1. Анализ и проектирование требований", "requirements/README.md"),
+        ("diagrams", "🔄 2. Диаграммы и моделирование процессов (BPMN, IDEF0, UML)", "diagrams/README.md"),
+        ("architecture/video-hosting", "🏗️ 3. Проектирование архитектуры систем (Видеохостинг до 50 ГБ)", "architecture/video-hosting/README.md"),
+        ("api", "🌐 4. Проектирование и тестирование API (OpenAPI 3.0 и Postman)", "api/README.md"),
+        ("db", "🗄️ 5. Базы данных и SQL-аналитика (PostgreSQL)", "db/README.md"),
+        ("python", "🐍 6. Python и анализ данных (Логи, алгоритмы, Pandas)", "python/README.md"),
+        ("git", "🐙 7. Git, Markdown и контроль версий (Шпаргалки)", "git/README.md"),
+    ]
 
-    overview = "\n\n".join(summary_cards)
+    cards = []
+    for folder, title, readme_rel in sections:
+        intro = extract_section_intro(readme_rel)
+        link = base_tree + folder
+        if intro:
+            cards.append(f"* **[{title}]({link})** — {intro}")
+        else:
+            cards.append(f"* **[{title}]({link})**")
+
+    overview = "\n\n".join(cards)
     return (
         "<details>\n"
         "<summary><h3>🛠️ 2. SA Engineering Sandbox — база инженерных артефактов</h3></summary>\n\n"
         "Систематизированная база практических кейсов, архитектурных схем, API-спецификаций, SQL/Python-скриптов и шаблонов. "
-        "Внутри репозитория каждый документ разворачивается прямо на странице:\n\n"
+        "Нажмите на любой раздел, чтобы открыть его артефакты (каждый документ внутри разворачивается прямо на странице):\n\n"
         f"{overview}\n\n"
-        f"🚀 [Открыть репозиторий SA-Engineering-Sandbox и развернуть артефакты](https://github.com{USER}/SA-Engineering-Sandbox)\n"
+        f"🚀 [Открыть репозиторий SA-Engineering-Sandbox и развернуть артефакты]({repo_url})\n"
         "</details>"
     )
 
@@ -118,7 +129,7 @@ def main() -> None:
     )
     stats_table = stats_match.group(1).strip() if stats_match else ""
 
-    projects_md = f"{build_tripplan_block()}\n\n{build_sandbox_block(sandbox_raw)}"
+    projects_md = f"{build_tripplan_block()}\n\n{build_sandbox_block()}"
 
     readme_path = PROFILE_DIR / "README.md"
     content = readme_path.read_text(encoding="utf-8")
