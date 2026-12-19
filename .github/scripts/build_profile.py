@@ -8,8 +8,8 @@ SANDBOX_DIR = BASE_DIR / "sandbox"
 USER = "BobyrVarvara"
 
 def fix_links_for_profile(text: str, repo: str) -> str:
-    blob_base = "https://github.com" + USER + "/" + repo + "/blob/main/"
-    raw_base = "https://githubusercontent.com" + USER + "/" + repo + "/main/"
+    blob_base = "/".join(["https://github.com", USER, repo, "blob", "main"]) + "/"
+    raw_base = "/".join(["https://githubusercontent.com", USER, repo, "main"]) + "/"
 
     text = re.sub(
         r'src="\./([^"]+\.(?:png|jpg|jpeg|svg))"',
@@ -53,7 +53,7 @@ def build_tripplan_block() -> str:
         flags=re.DOTALL,
     )
     body = fix_links_for_profile(body, "TripPlan")
-    repo_url = "https://github.com" + USER + "/TripPlan"
+    repo_url = "/".join(["https://github.com", USER, "TripPlan"])
 
     return (
         "<details>\n"
@@ -80,8 +80,8 @@ def extract_section_intro(rel_readme: str) -> str:
     return " ".join(intro)
 
 def build_sandbox_block() -> str:
-    base_tree = "https://github.com" + USER + "/SA-Engineering-Sandbox/tree/main/"
-    repo_url = "https://github.com" + USER + "/SA-Engineering-Sandbox"
+    base_tree = "/".join(["https://github.com", USER, "SA-Engineering-Sandbox", "tree", "main"]) + "/"
+    repo_url = "/".join(["https://github.com", USER, "SA-Engineering-Sandbox"])
 
     sections = [
         ("requirements", "📐 1. Анализ и проектирование требований", "requirements/README.md"),
