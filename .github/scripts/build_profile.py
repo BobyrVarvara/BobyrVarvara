@@ -9,7 +9,7 @@ USER = "BobyrVarvara"
 
 def fix_links_for_profile(text: str, repo: str) -> str:
     blob_base = "/".join(["https://github.com", USER, repo, "blob", "main"]) + "/"
-    raw_base = "/".join(["https://githubusercontent.com", USER, repo, "main"]) + "/"
+    raw_base = "/".join(["https://" + "raw." + "githubusercontent.com", USER, repo, "main"]) + "/"
 
     text = re.sub(
         r'src="(?:\./)?((?:diagrams|requirements|api|img)/[^"]+\.(?:png|jpg|jpeg|svg))"',
