@@ -1,48 +1,44 @@
 # Привет! Меня зовут Варвара, я системный аналитик 🚀
 
-Специализируюсь на проектировании ИТ-систем, сборе требований, моделировании бизнес-процессов и проектировании API. В моем портфолио собраны практические кейсы из разных доменов (MedTech, IoT, Логистика), демонстрирующие коммерческий подход к системному анализу.
+Специализируюсь на сборе и формализации требований, моделировании бизнес-процессов, проектировании архитектуры, REST API и реляционных баз данных. В моём портфолио собраны как сквозные проекты (от интервью и CJM до спецификации SRS и OpenAPI), так и практические кейсы по SQL, Python и архитектуре высоконагруженных систем.
 
 ---
 
-### 🛠 Мой стек технологий и инструменты
-* **Анализ и требования:** SRS, Use Cases, User Stories, MindMaps.
-* **Моделирование процессов и архитектуры:** BPMN 2.0, UML (Sequence, Class, Component, Use Case), DFD.
-* **Проектирование API и интеграций:** REST (OpenAPI / Swagger), gRPC, Брокеры сообщений (Apache Kafka, RabbitMQ).
-* **Базы данных:** PostgreSQL (Проектирование ERD, сложные SQL-запросы: JOINs, оконные функции).
-* **Инструменты:** Enterprise Architect / Draw.io, Miro, Postman, GitHub.
+## 🛠 Стек технологий и инструменты
+
+* **Анализ и требования:** выявление и классификация требований (по Вигерсу, синтаксис EARS), SRS (IEEE 830 / ГОСТ), Use Cases, User Stories (INVEST, MoSCoW), CJM, MindMap, Business Model Canvas, ФЛК экранных форм.
+* **Моделирование процессов и архитектуры:** BPMN 2.0 (As-Is / To-Be), IDEF0, UML 2.5 (Use Case, Sequence, Class, Activity, Component, Deployment), проектирование отказоустойчивых систем.
+* **API и интеграции:** REST API, OpenAPI 3.0 (Swagger YAML), JSON / XML, интеграция с внешними сервисами (ФНС/ЕГРЮЛ, ФИАС, БИК ЦБ РФ, эквайринг), тестирование в Postman (переменные окружения, JS-автотесты).
+* **Базы данных и SQL:** PostgreSQL (проектирование БД и ER-диаграмм, DDL/DML, сложные `JOIN`, оконные функции, рекурсивные `CTE`, оптимизация через `EXPLAIN ANALYZE` и `MATERIALIZED VIEW`, транзакции, `PL/pgSQL`).
+* **Python и анализ данных:** Python 3.10+, потоковая обработка JSON/CSV-логов, Pandas (`merge`, `pivot_table`, `.loc`, регулярные выражения).
+* **Инструменты:** PlantUML, Mermaid, StormBPMN, Draw.io, Miro, Holst, Postman, Swagger Editor, VS Code, Git / GitHub (GitHub Actions).
 
 ---
 
-### 🗺 Матрица компетенций и проекты
-*Нажмите на ссылку в таблице, чтобы перейти к конкретному артефакту в репозитории проекта.*
+## 📊 Статистика инженерной базы знаний
 
-| Проект / Бизнес-домен | Требования и логика | Архитектура и Схемы | Интеграции и Данные |
-| :--- | :--- | :--- | :--- |
-| [**📱 TripPlan**](https://github.com/BobyrVarvara/TripPlan/tree/main) <br>*(Дипломный проект)* | [Interview, ](https://github.com/BobyrVarvara/TripPlan/blob/main/requirements/interview.md)<br> [Use Cases, ](https://github.com/BobyrVarvara/TripPlan/blob/main/requirements/usecases.md) <br> [Спецификация (скачать .doc)](https://github.com/BobyrVarvara/TripPlan/blob/main/requirements/srs.docx) | [Use Case Diagram, ](https://github.com/BobyrVarvara/TripPlan/blob/main/diagrams/src/usecasediagram.md) <br> [Class Diagram, ](https://github.com/BobyrVarvara/TripPlan/blob/main/diagrams/src/classdiagram.md) <br> [ER-diagram, ](https://github.com/BobyrVarvara/TripPlan/blob/main/diagrams/src/erdiagram.md)| [REST API Swagger, ](https://github.com/BobyrVarvara/TripPlan/blob/main/api/infoapi.md) <br> [REST API Swagger yaml, ](https://github.com/BobyrVarvara/TripPlan/blob/main/api/openapi.yaml)|
-| [**🧠 MedTech / ИИ**](https://github.com/BobyrVarvara/MedTech) <br>*(Онлайн-запись)* | [SRS (152-ФЗ / NFR)](https://github.com) | [UML Sequence Digram](https://github.com) | [gRPC & REST Specs](https://github.com) |
-| [**🚚 Logistics / Marketplaces**](https://github.com/BobyrVarvara/Logistics-Marketplaces) <br>*(Ценообразование)* | [Бизнес-цели (STAR)](https://github.com) | [BPMN 2.0 (As-Is/To-Be)](https://github.com) <br> [Component Diagram](https://github.com) | [Kafka & RabbitMQ Схемы](https://github.com) <br> [PostgreSQL ERD](https://github.com) |
-| [**🌱 GreenTech / IoT**](https://github.com/BobyrVarvara/GreenTech-IoT) <br>*(Умный дом)* | [User Stories](https://github.com) | [Data Flow Diagram (DFD)](https://github.com) | [Сложные SQL-запросы](https://github.com) <br> (MQTT протокол) |
-
-<br>
-
-
-
-## 🛠️ Инженерная песочница и база технических артефактов
-
-Кроме указанных проектов, я веду репозиторий-базу знаний: **[SA Engineering Sandbox](https://github.com/BobyrVarvara/SA-Engineering-Sandbox/blob/main/README.md)**. 
-Сюда я складываю изолированные скрипты, шаблоны док и схемы.
-
-* **Бизнес-моделирование и процессы:** Примеры моделирования бизнес-процессов в нотации BPMN 2.0.
-* **Требования и UI-прототипы:**  Примеры MindMap, Business Model Canvas и CJM. Списки ФТ/НФТ. Шаблоны спецификаций SRS. Kликабельные прототипы интерфейсов из Figma.
-* **БД и SQL:** Скрипты создания таблиц (DDL/DML), работа через консоль psql. Примеры  сложных агрегационных и оконных функций в PostgreSQL.
-* **Интеграции:** Контракты REST API в формате OpenAPI/Swagger (YAML) и структуры XML/XSD.
-* **Python & Pandas:** Скрипты трансформации, фильтрации и очистки массивов данных с помощью Python и библиотеки Pandas.
-* **QA и Git:** Шаблоны тест-кейсов для API, чек-листы для проверки требований и краткая шпаргалка по командам Git (Git Flow).
+<!-- START_SANDBOX_STATS -->
+<!-- END_SANDBOX_STATS -->
 
 ---
 
-### 📫 Как со мной связаться
+## 📂 Проекты портфолио (нажмите, чтобы развернуть и посмотреть)
 
-* **Email:** varyabobyr@gmail.com, honey_m@inbox.ru
-* **Резюме:** [[Ссылка на HeadHunter](https://krasnodar.hh.ru/resume/fc20445fff0c247ce50039ed1f625672304552)]
+<!-- START_PORTFOLIO_PROJECTS -->
+<!-- END_PORTFOLIO_PROJECTS -->
 
+---
+
+## 🎯 В планах и развитии (Roadmap пет-проектов)
+
+После завершения базового портфолио планирую углубить практику в следующих доменах:
+* **🧠 MedTech / ИИ (Онлайн-запись к врачу):** проектирование интеграций с МИС через gRPC и REST API, проработка требований безопасности и 152-ФЗ, Sequence-диаграммы.
+* **🚚 Logistics / Marketplaces (Динамическое ценообразование):** моделирование асинхронного взаимодействия микросервисов через брокеры сообщений (Apache Kafka / RabbitMQ), Component-диаграммы и проектирование БД в PostgreSQL.
+* **🌱 GreenTech / IoT (Умный дом):** проектирование потоков телеметрии (DFD, протокол MQTT) и аналитических SQL-запросов для обработки событий датчиков.
+
+---
+
+## 📫 Как со мной связаться
+
+* **Email:** varyabobyr@gmail.com · honey_m@inbox.ru
+* **Резюме:** [Открыть резюме на HeadHunter](https://hh.ru)
