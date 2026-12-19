@@ -12,15 +12,13 @@ def fix_links_for_profile(text: str, repo: str) -> str:
     raw_base = "/".join(["https://" + "raw." + "githubusercontent.com", USER, repo, "main"]) + "/"
 
     for folder in ("diagrams/", "requirements/", "api/"):
-        text = text.replace(f'src="./{folder}', f'src="{raw_base}{folder}')
-        text = text.replace(f'src="{folder}', f'src="{raw_base}{folder}')
-        text = text.replace(f'href="./{folder}', f'href="{blob_base}{folder}')
-        text = text.replace(f'href="{folder}', f'href="{blob_base}{folder}')
-        text = text.replace(f'](./{folder}', f']({blob_base}{folder}')
-        text = text.replace(f']({folder}', f']({blob_base}{folder}')
+        for prefix in ("./", "/", ""):
+            for quote in ('"', "'"):
+                text = text.replace(f"src={quote}{prefix}{folder}", f"src={quote}{raw_base}{folder}")
+                text = text.replace(f"href={quote}{prefix}{folder}", f"href={quote}{blob_base}{folder}")
+            text = text.replace(f"]({prefix}{folder}", f"]({blob_base}{folder}")
 
     return text
-
 
 def build_tripplan_block() -> str:
     raw = (TRIPPLAN_DIR / "README.md").read_text(encoding="utf-8")
