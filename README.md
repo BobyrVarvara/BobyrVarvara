@@ -1048,7 +1048,7 @@ currencies ||--o{ expenses
 
  
 
-📥 <a href="api/openapi.yaml" download>Скачать YAML-файл OpenAPI (.yaml)</a> | 📄 [Открыть описание API](https://github.com/BobyrVarvara/TripPlan/blob/main/api/info-api.md)
+📥 <a href="https://github.com/BobyrVarvara/TripPlan/blob/main/api/openapi.yaml" download>Скачать YAML-файл OpenAPI (.yaml)</a> | 📄 [Открыть описание API](https://github.com/BobyrVarvara/TripPlan/blob/main/api/info-api.md)
 
 
 </details>
