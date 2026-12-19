@@ -107,7 +107,7 @@
 |  			38 		  | Нужны 			нативные приложения (iOS и Android отдельно) 			или кроссплатформенная разработка 			(например, на Flutter/React Native) 		                     | Кросплатформенные 		                                                                                                                                             |
 |  			39 		  | Есть 			ли готовый брендбук турагентства, 			которого нужно придерживаться 		                                                                         | Нет, 			на ваш выбор 		                                                                                                                                             |
 
-📄 [Открыть исходный файл](https://github.comBobyrVarvara/TripPlan/blob/main/requirements/interview.md)
+📄 [Открыть исходный файл](https://github.com/BobyrVarvara/TripPlan/blob/main/requirements/interview.md)
 </details>
 <!-- END_INTERVIEW_SPOILER -->
 
@@ -238,7 +238,7 @@ UC_SelectPlace --> ymaps : "Поиск точки"
 
 </details>
 
-📄 [Открыть исходный файл с PlantUML-кодом](https://github.comBobyrVarvara/TripPlan/blob/main/diagrams/src/use-case-diagram.md)
+📄 [Открыть исходный файл с PlantUML-кодом](https://github.com/BobyrVarvara/TripPlan/blob/main/diagrams/src/use-case-diagram.md)
 </details>
 <!-- END_USECASE_DIAGRAM_SPOILER -->
 
@@ -619,7 +619,7 @@ UC_SelectPlace --> ymaps : "Поиск точки"
 
  
 
-📄 [Открыть исходный файл](https://github.comBobyrVarvara/TripPlan/blob/main/requirements/use-cases.md)
+📄 [Открыть исходный файл](https://github.com/BobyrVarvara/TripPlan/blob/main/requirements/use-cases.md)
 </details>
 <!-- END_USECASES_SPOILER -->
 
@@ -806,7 +806,7 @@ FileTypes "1" <-- "0..*" Documents : определяет формат
 
 </details>
 
-📄 [Открыть исходный файл с PlantUML-кодом](https://github.comBobyrVarvara/TripPlan/blob/main/diagrams/src/class-diagram.md)
+📄 [Открыть исходный файл с PlantUML-кодом](https://github.com/BobyrVarvara/TripPlan/blob/main/diagrams/src/class-diagram.md)
 </details>
 <!-- END_CLASSES_SPOILER -->
 
@@ -998,7 +998,7 @@ currencies ||--o{ expenses
 
 </details>
 
-📄 [Открыть исходный файл с PlantUML-кодом](https://github.comBobyrVarvara/TripPlan/blob/main/diagrams/src/er-diagram.md)
+📄 [Открыть исходный файл с PlantUML-кодом](https://github.com/BobyrVarvara/TripPlan/blob/main/diagrams/src/er-diagram.md)
 </details>
 <!-- END_ERD_SPOILER -->
 
@@ -1048,7 +1048,7 @@ currencies ||--o{ expenses
 
  
 
-📥 <a href="api/openapi.yaml" download>Скачать YAML-файл OpenAPI (.yaml)</a> | 📄 [Открыть описание API](https://github.comBobyrVarvara/TripPlan/blob/main/api/info-api.md)
+📥 <a href="api/openapi.yaml" download>Скачать YAML-файл OpenAPI (.yaml)</a> | 📄 [Открыть описание API](https://github.com/BobyrVarvara/TripPlan/blob/main/api/info-api.md)
 
 
 </details>
@@ -1065,13 +1065,13 @@ currencies ||--o{ expenses
 4. Нефункциональные требования
 5. Приложения
 
-📄 [Открыть полный файл спецификации SRS](https://github.comBobyrVarvara/TripPlan/blob/main/requirements/srs.md)
+📄 [Открыть полный файл спецификации SRS](https://github.com/BobyrVarvara/TripPlan/blob/main/requirements/srs.md)
 
 
 </details>
 <!-- END_SRS_SPOILER -->
 
-🚀 [Открыть репозиторий TripPlan целиком](https://github.comBobyrVarvara/TripPlan)
+🚀 [Открыть репозиторий TripPlan целиком](https://github.com/BobyrVarvara/TripPlan)
 </details>
 
 <details>
@@ -1079,21 +1079,21 @@ currencies ||--o{ expenses
 
 Систематизированная база практических кейсов, архитектурных схем, API-спецификаций, SQL/Python-скриптов и шаблонов. Нажмите на любой раздел, чтобы открыть его артефакты (каждый документ внутри разворачивается прямо на странице):
 
-* **[📐 1. Анализ и проектирование требований](https://github.comBobyrVarvara/SA-Engineering-Sandbox/tree/main/requirements)** — Собрала здесь практические кейсы по выявлению и формализации требований, два сквозных мини-проекта (от CJM до дорожной карты), рабочие шаблоны и конспекты по стандартам документирования. Каждый документ можно развернуть и посмотреть прямо на этой странице.
+* **[📐 1. Анализ и проектирование требований](https://github.com/BobyrVarvara/SA-Engineering-Sandbox/tree/main/requirements)** — Собрала здесь практические кейсы по выявлению и формализации требований, два сквозных мини-проекта (от CJM до дорожной карты), рабочие шаблоны и конспекты по стандартам документирования. Каждый документ можно развернуть и посмотреть прямо на этой странице.
 
-* **[🔄 2. Диаграммы и моделирование процессов (BPMN, IDEF0, UML)](https://github.comBobyrVarvara/SA-Engineering-Sandbox/tree/main/diagrams)** — Собрала здесь примеры схем в нотациях **BPMN 2.0**, **IDEF0** и **UML** (Use Case, Activity, Class Diagram), исходные `.bpmn`-файлы и готовые шаблоны PlantUML-кода.
+* **[🔄 2. Диаграммы и моделирование процессов (BPMN, IDEF0, UML)](https://github.com/BobyrVarvara/SA-Engineering-Sandbox/tree/main/diagrams)** — Собрала здесь примеры схем в нотациях **BPMN 2.0**, **IDEF0** и **UML** (Use Case, Activity, Class Diagram), исходные `.bpmn`-файлы и готовые шаблоны PlantUML-кода.
 
-* **[🏗️ 3. Проектирование архитектуры систем (Видеохостинг до 50 ГБ)](https://github.comBobyrVarvara/SA-Engineering-Sandbox/tree/main/architecture/video-hosting)** — Спроектировала микросервисную архитектуру платформы для загрузки, обработки и просмотра видео объёмом до 50 ГБ. Продумала, как система будет выдерживать пиковые нагрузки, работать без простоев при сбоях отдельных узлов и быстро отдавать ролики зрителям из разных регионов.
+* **[🏗️ 3. Проектирование архитектуры систем (Видеохостинг до 50 ГБ)](https://github.com/BobyrVarvara/SA-Engineering-Sandbox/tree/main/architecture/video-hosting)** — Спроектировала микросервисную архитектуру платформы для загрузки, обработки и просмотра видео объёмом до 50 ГБ. Продумала, как система будет выдерживать пиковые нагрузки, работать без простоев при сбоях отдельных узлов и быстро отдавать ролики зрителям из разных регионов.
 
-* **[🌐 4. Проектирование и тестирование API (OpenAPI 3.0 и Postman)](https://github.comBobyrVarvara/SA-Engineering-Sandbox/tree/main/api)** — Собрала здесь примеры проектирования REST API в стандарте **OpenAPI 3.0 (Swagger)** на кейсе кинотеатра «Искорка» (3 версии контракта) и коллекцию автотестов CRUD-операций в **Postman**. Любой документ или спецификацию можно развернуть прямо на этой странице.
+* **[🌐 4. Проектирование и тестирование API (OpenAPI 3.0 и Postman)](https://github.com/BobyrVarvara/SA-Engineering-Sandbox/tree/main/api)** — Собрала здесь примеры проектирования REST API в стандарте **OpenAPI 3.0 (Swagger)** на кейсе кинотеатра «Искорка» (3 версии контракта) и коллекцию автотестов CRUD-операций в **Postman**. Любой документ или спецификацию можно развернуть прямо на этой странице.
 
-* **[🗄️ 5. Базы данных и SQL-аналитика (PostgreSQL)](https://github.comBobyrVarvara/SA-Engineering-Sandbox/tree/main/db)** — Собрала здесь практические SQL-скрипты (проектирование реляционных схем, сложные `JOIN`, оконные функции, рекурсивные `CTE`, оптимизация через `EXPLAIN ANALYZE` и `MATERIALIZED VIEW`, триггеры и функции на `PL/pgSQL`) и рабочие шпаргалки по **PostgreSQL**.
+* **[🗄️ 5. Базы данных и SQL-аналитика (PostgreSQL)](https://github.com/BobyrVarvara/SA-Engineering-Sandbox/tree/main/db)** — Собрала здесь практические SQL-скрипты (проектирование реляционных схем, сложные `JOIN`, оконные функции, рекурсивные `CTE`, оптимизация через `EXPLAIN ANALYZE` и `MATERIALIZED VIEW`, триггеры и функции на `PL/pgSQL`) и рабочие шпаргалки по **PostgreSQL**.
 
-* **[🐍 6. Python и анализ данных (Логи, алгоритмы, Pandas)](https://github.comBobyrVarvara/SA-Engineering-Sandbox/tree/main/python)** — Собрала здесь скрипты на Python для потоковой обработки JSON/CSV-логов без перегрузки памяти, консольное приложение, задачи по анализу табличных данных в **Pandas** и рабочие конспекты.
+* **[🐍 6. Python и анализ данных (Логи, алгоритмы, Pandas)](https://github.com/BobyrVarvara/SA-Engineering-Sandbox/tree/main/python)** — Собрала здесь скрипты на Python для потоковой обработки JSON/CSV-логов без перегрузки памяти, консольное приложение, задачи по анализу табличных данных в **Pandas** и рабочие конспекты.
 
-* **[🐙 7. Git, Markdown и контроль версий (Шпаргалки)](https://github.comBobyrVarvara/SA-Engineering-Sandbox/tree/main/git)** — Собрала здесь рабочие шпаргалки по работе с Git и GitHub (из командной строки и VS Code) и правилам оформления технической документации в Markdown.
+* **[🐙 7. Git, Markdown и контроль версий (Шпаргалки)](https://github.com/BobyrVarvara/SA-Engineering-Sandbox/tree/main/git)** — Собрала здесь рабочие шпаргалки по работе с Git и GitHub (из командной строки и VS Code) и правилам оформления технической документации в Markdown.
 
-🚀 [Открыть репозиторий SA-Engineering-Sandbox и развернуть артефакты](https://github.comBobyrVarvara/SA-Engineering-Sandbox)
+🚀 [Открыть репозиторий SA-Engineering-Sandbox и развернуть артефакты](https://github.com/BobyrVarvara/SA-Engineering-Sandbox)
 </details>
 <!-- END_PORTFOLIO_PROJECTS -->
 
