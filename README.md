@@ -120,7 +120,7 @@
 
 <p align="center">
   <!-- Здесь подгружается ваша готовая картинка из папки img -->
-  <img src="/diagrams/img/use-case-diagram.png" alt="Use Case Диаграмма Системы Путешествий" width="800">
+  <img src="https://raw.githubusercontent.com/BobyrVarvara/TripPlan/main/diagrams/img/use-case-diagram.png" alt="Use Case Диаграмма Системы Путешествий" width="800">
   <br>
   <em>Рисунок 1 — Диаграмма вариантов использования (Use Case)</em>
 </p>
@@ -631,7 +631,7 @@ UC_SelectPlace --> ymaps : "Поиск точки"
 
 <p align="center">
   
-  <img src="/diagrams/img/class-diagram.png" alt="Диаграмма  классов Системы Путешествий" width="800">
+  <img src="https://raw.githubusercontent.com/BobyrVarvara/TripPlan/main/diagrams/img/class-diagram.png" alt="Диаграмма  классов Системы Путешествий" width="800">
   <br>
   <em> Рисунок 2 — Диаграмма классов </em>
 </p>
@@ -817,7 +817,7 @@ FileTypes "1" <-- "0..*" Documents : определяет формат
 Разработала ER-диаграмму для визуализации структуры данных. На ней зафиксировала все сущности, их характеристики и взаимосвязи. <br>
 <p align="center">
   
-  <img src="/diagrams/img/er-diagram.png" alt="ER Диаграмма Системы Путешествий" width="800">
+  <img src="https://raw.githubusercontent.com/BobyrVarvara/TripPlan/main/diagrams/img/er-diagram.png" alt="ER Диаграмма Системы Путешествий" width="800">
   <br>
   <em> Рисунок 3 — ER-Диаграмма </em>
 </p>
