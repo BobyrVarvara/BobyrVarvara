@@ -6,12 +6,12 @@
 
 ## 🛠 Стек технологий и инструменты
 
-* **Анализ и требования:** выявление и классификация требований (по Вигерсу, синтаксис EARS), SRS (IEEE 830 / ГОСТ), Use Cases, User Stories (INVEST, MoSCoW), CJM, MindMap, Business Model Canvas, ФЛК экранных форм.
+* **Анализ и требования:** выявление и классификация требований, SRS (IEEE 830), Use Cases, User Stories (INVEST, MoSCoW), CJM, MindMap, Business Model Canvas.
 * **Моделирование процессов и архитектуры:** BPMN 2.0 (As-Is / To-Be), IDEF0, UML 2.5 (Use Case, Sequence, Class, Activity, Component, Deployment), проектирование отказоустойчивых систем.
 * **API и интеграции:** REST API, OpenAPI 3.0 (Swagger YAML), JSON / XML, интеграция с внешними сервисами (ФНС/ЕГРЮЛ, ФИАС, БИК ЦБ РФ, эквайринг), тестирование в Postman (переменные окружения, JS-автотесты).
 * **Базы данных и SQL:** PostgreSQL (проектирование БД и ER-диаграмм, DDL/DML, сложные `JOIN`, оконные функции, рекурсивные `CTE`, оптимизация через `EXPLAIN ANALYZE` и `MATERIALIZED VIEW`, транзакции, `PL/pgSQL`).
 * **Python и анализ данных:** Python 3.10+, потоковая обработка JSON/CSV-логов, Pandas (`merge`, `pivot_table`, `.loc`, регулярные выражения).
-* **Инструменты:** PlantUML, Mermaid, StormBPMN, Draw.io, Miro, Holst, Postman, Swagger Editor, VS Code, Git / GitHub (GitHub Actions).
+* **Инструменты:** PlantUML, StormBPMN, Draw.io, Miro, Holst, Postman, Swagger Editor, VS Code, Git / GitHub (GitHub Actions).
 
 ---
 
