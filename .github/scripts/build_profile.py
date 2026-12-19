@@ -12,24 +12,24 @@ def fix_links_for_profile(text: str, repo: str) -> str:
     raw_base = "/".join(["https://githubusercontent.com", USER, repo, "main"]) + "/"
 
     text = re.sub(
-        r'src="\./([^"]+\.(?:png|jpg|jpeg|svg))"',
+        r'src="(?:\./)?((?:diagrams|requirements|api|img)/[^"]+\.(?:png|jpg|jpeg|svg))"',
         rf'src="{raw_base}\1"',
         text,
         flags=re.IGNORECASE,
     )
     text = re.sub(
-        r'!\[([^\]]*)\]\(\./([^)]+\.(?:png|jpg|jpeg|svg))\)',
+        r'!\[([^\]]*)\]\((?:\./)?((?:diagrams|requirements|api|img)/[^)]+\.(?:png|jpg|jpeg|svg))\)',
         rf'![\1]({raw_base}\2)',
         text,
         flags=re.IGNORECASE,
     )
     text = re.sub(
-        r'href="\./([^"]+)"',
+        r'href="(?:\./)?((?:diagrams|requirements|api|img)/[^"]+)"',
         rf'href="{blob_base}\1"',
         text,
     )
     text = re.sub(
-        r'\]\(\./([^)]+)\)',
+        r'\]\((?:\./)?((?:diagrams|requirements|api|img)/[^)]+)\)',
         rf']({blob_base}\1)',
         text,
     )
