@@ -18,8 +18,22 @@ jobs:
   build-profile:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
+      - name: Checkout Profile repository
         uses: actions/checkout@v4
+        with:
+          path: profile
+
+      - name: Checkout TripPlan repository
+        uses: actions/checkout@v4
+        with:
+          repository: BobyrVarvara/TripPlan
+          path: tripplan
+
+      - name: Checkout Sandbox repository
+        uses: actions/checkout@v4
+        with:
+          repository: BobyrVarvara/SA-Engineering-Sandbox
+          path: sandbox
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -27,9 +41,10 @@ jobs:
           python-version: '3.11'
 
       - name: Run profile builder
-        run: python .github/scripts/build_profile.py
+        run: python profile/.github/scripts/build_profile.py
 
       - name: Commit and Push changes
+        working-directory: profile
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@github.com"

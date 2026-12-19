@@ -1,14 +1,11 @@
 import re
-import urllib.request
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
+BASE_DIR = Path(__file__).resolve().parents[3]
+PROFILE_DIR = BASE_DIR / "profile"
+TRIPPLAN_DIR = BASE_DIR / "tripplan"
+SANDBOX_DIR = BASE_DIR / "sandbox"
 USER = "BobyrVarvara"
-
-def fetch_raw(repo: str, path: str) -> str:
-    url = f"https://githubusercontent.com{USER}/{repo}/main/{path}"
-    with urllib.request.urlopen(url, timeout=15) as resp:
-        return resp.read().decode("utf-8")
 
 def fix_links_for_profile(text: str, repo: str) -> str:
     blob_base = f"https://github.com{USER}/{repo}/blob/main/"
@@ -39,7 +36,7 @@ def fix_links_for_profile(text: str, repo: str) -> str:
     return text
 
 def build_tripplan_block() -> str:
-    raw = fetch_raw("TripPlan", "README.md")
+    raw = (TRIPPLAN_DIR / "README.md").read_text(encoding="utf-8")
     lines = raw.splitlines()
     body = "\n".join(lines[1:] if lines and lines[0].startswith("# ") else lines).strip()
 
@@ -113,7 +110,7 @@ def replace_block(text: str, marker: str, replacement: str) -> str:
     return pattern.sub(lambda m: f"{m.group(1)}\n{replacement}\n{m.group(2)}", text)
 
 def main() -> None:
-    sandbox_raw = fetch_raw("SA-Engineering-Sandbox", "README.md")
+    sandbox_raw = (SANDBOX_DIR / "README.md").read_text(encoding="utf-8")
     stats_match = re.search(
         r"<!-- START_STATS_TABLE -->(.*?)<!-- END_STATS_TABLE -->",
         sandbox_raw,
@@ -123,7 +120,7 @@ def main() -> None:
 
     projects_md = f"{build_tripplan_block()}\n\n{build_sandbox_block(sandbox_raw)}"
 
-    readme_path = ROOT / "README.md"
+    readme_path = PROFILE_DIR / "README.md"
     content = readme_path.read_text(encoding="utf-8")
     content = replace_block(content, "SANDBOX_STATS", stats_table)
     content = replace_block(content, "PORTFOLIO_PROJECTS", projects_md)
