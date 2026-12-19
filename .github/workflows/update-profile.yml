@@ -1,0 +1,40 @@
+name: Auto Build Profile README
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/scripts/build_profile.py'
+      - '.github/workflows/update-profile.yml'
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run profile builder
+        run: python .github/scripts/build_profile.py
+
+      - name: Commit and Push changes
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@github.com"
+          if ! git diff --exit-code README.md; then
+            git add README.md
+            git commit -m "docs: auto update profile portfolio [skip ci]"
+            git push
+          fi
