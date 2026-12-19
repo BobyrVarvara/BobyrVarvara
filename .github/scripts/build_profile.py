@@ -11,29 +11,16 @@ def fix_links_for_profile(text: str, repo: str) -> str:
     blob_base = "/".join(["https://github.com", USER, repo, "blob", "main"]) + "/"
     raw_base = "/".join(["https://" + "raw." + "githubusercontent.com", USER, repo, "main"]) + "/"
 
-    text = re.sub(
-        r'src="(?:\./)?((?:diagrams|requirements|api|img)/[^"]+\.(?:png|jpg|jpeg|svg))"',
-        rf'src="{raw_base}\1"',
-        text,
-        flags=re.IGNORECASE,
-    )
-    text = re.sub(
-        r'!\[([^\]]*)\]\((?:\./)?((?:diagrams|requirements|api|img)/[^)]+\.(?:png|jpg|jpeg|svg))\)',
-        rf'![\1]({raw_base}\2)',
-        text,
-        flags=re.IGNORECASE,
-    )
-    text = re.sub(
-        r'href="(?:\./)?((?:diagrams|requirements|api|img)/[^"]+)"',
-        rf'href="{blob_base}\1"',
-        text,
-    )
-    text = re.sub(
-        r'\]\((?:\./)?((?:diagrams|requirements|api|img)/[^)]+)\)',
-        rf']({blob_base}\1)',
-        text,
-    )
+    for folder in ("diagrams/", "requirements/", "api/"):
+        text = text.replace(f'src="./{folder}', f'src="{raw_base}{folder}')
+        text = text.replace(f'src="{folder}', f'src="{raw_base}{folder}')
+        text = text.replace(f'href="./{folder}', f'href="{blob_base}{folder}')
+        text = text.replace(f'href="{folder}', f'href="{blob_base}{folder}')
+        text = text.replace(f'](./{folder}', f']({blob_base}{folder}')
+        text = text.replace(f']({folder}', f']({blob_base}{folder}')
+
     return text
+
 
 def build_tripplan_block() -> str:
     raw = (TRIPPLAN_DIR / "README.md").read_text(encoding="utf-8")
